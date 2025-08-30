@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Travel Explorer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1>Welcome to Travel Explorer</h1>
+      <p class="lead">Discover India’s beauty with personalized travel recommendations</p>
+    </div>
+  </header>
+
+  <!-- Search -->
+   <!-- Hero Section with Banner Image -->
+<section class="hero">
+  <img src="images/india1.jpg" alt="Beautiful India" class="hero-img">
+  <div class="hero-text">
+    <h1>Welcome to Travel Explorer</h1>
+    <p>Discover India’s most beautiful destinations tailored for you.</p>
+  </div>
+</section>
+
+<!-- Recommendations Section -->
+<section class="recommendations">
+  <h2>Popular Recommendations</h2>
+
+  <div class="recommendation-card">
+    <img src="baga-sea-beach.jpg" alt="Beach">
+    <h3>Goa Beaches</h3>
+    <p>Relax on the golden sands of Goa, known for vibrant nightlife and serene sunsets.</p>
+  </div>
+
+  <div class="recommendation-card">
+    <img src="Kedarnath.webp" alt="Temple">
+    <h3>Kedarnath Temple</h3>
+    <p>Explore spiritual bliss at Kedarnath, one of the most sacred temples in India.</p>
+  </div>
+
+  <div class="recommendation-card">
+    <img src="newdelhi.jpg" alt="India City">
+    <h3>New Delhi</h3>
+    <p>Experience the heart of India with its rich history, culture, and modern vibes.</p>
+  </div>
+</section>
+
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Find Your Next Adventure</h2>
+    <div class="input-group mb-3">
+      <input type="text" id="searchInput" class="form-control" placeholder="Type 'beach', 'temple', or 'India'...">
+      <button class="btn btn-success" onclick="searchDestination()">Search</button>
+    </div>
+    <div id="results" class="row gy-4"></div>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
